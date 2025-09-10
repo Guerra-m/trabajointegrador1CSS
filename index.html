@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiTienda</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="contenedor__nav">
+            <div class="nav__brand">
+                <a href="#top" class="site-header__logo" aria-label="Inicio">
+                    <span class="site-header__mark" aria-hidden="true">M</span>
+                </a>
+                <h2 class="nav__title">MiTienda</h2>
+            </div>
+
+            <!-- Navegación desktop -->
+            <ul class="nav__lista">
+                <li><a class="nav__links" href="#novedades"><span>Novedades</span></a></li>
+                <li><a class="nav__links" href="#ofertas"><span>Ofertas</span></a></li>
+                <li><a class="nav__links" href="#contacto"><span>Contacto</span></a></li>
+            </ul>
+
+            <!-- Navegación mobile -->
+            <div class="nav__toggleMobile">
+                <span class="material-symbols-outlined">menu</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <div class="top-blocks">
+            <!-- Bloque 3 Sistema de botones -->
+            <section class="sistema">
+                <h2 class="sistema__title">1) Sistema de Botones</h2>
+                <div class="btn-group">
+                    <button class="btn btn--primary">Primario</button>
+                    <button class="btn btn--secondary">Secundario</button>
+                    <button class="btn btn--outline">Outline</button>
+                    <button class="btn btn--danger">Peligro</button>
+                    <button class="btn btn--icon">
+                        <img src="/assets/search.png" alt="Agregar" class="btn__icon"> Con icono
+                    </button>
+                    <button class="btn" disabled>Deshabilitado</button>
+                </div>
+            </section>
+
+            <!-- Bloque 4 Tarjeta de productos -->
+            <section class="productos">
+                <h2 class="productos__title">2) Tarjeta de Producto</h2>
+
+                <article class="product-card">
+                    <div class="product-card__media">
+                        <img src="/assets/zapatillas.webp" alt="Zapatillas deportivas" class="product-card__img">
+                        <span class="product-card__badge">Nuevo</span>
+                    </div>
+
+                    <div class="product-card__info">
+                        <h3 class="product-card__title">Zapatillas Runner Pro</h3>
+                        <p class="product-card__desc">Amortiguación ligera, malla respirable y suela antideslizante.
+                            Perfectas para entrenar todos los días.</p>
+
+                        <div class="product-card__price-box">
+                            <span class="product-card__price">$24.999</span>
+                            <span class="product-card__old-price">$29.999</span>
+                        </div>
+
+                        <div class="btn-group">
+                            <button class="btn btn--primary">Comprar ahora</button>
+                            <button class="btn btn--outline">
+                                <img src="/assets/circle-dashed-plus.png" alt="Agregar" class="btn__icon"> Añadir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div> 
+
+        <!-- Bloque 5 Secciones de relleno -->
+        <section id="novedades" class="panel container">
+            <h2>Novedades</h2>
+            <p class="code-note">Sección de relleno para probar el menú.</p>
+        </section>
+
+        <section id="ofertas" class="panel container">
+            <h2>Ofertas</h2>
+            <p class="code-note">Otra sección de relleno.</p>
+        </section>
+
+        <section id="contacto" class="panel container">
+            <h2>Contacto</h2>
+            <p class="code-note">Más contenido de ejemplo.</p>
+        </section>
+
+
+    </main>
+</body>
+
+</html>
